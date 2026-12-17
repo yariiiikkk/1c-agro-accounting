@@ -1,0 +1,216 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<ConfigDumpInfo xmlns="http://v8.1c.ru/8.3/xcf/dumpinfo" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" format="Hierarchical" version="2.20">
+	<ConfigVersions>
+		<Metadata name="AccumulationRegister.ОстаткиТМЦ" id="51cb44e6-13cb-4b0b-8e91-406505ddc39d" configVersion="0efbd519c232c947a48ad676fa6d661100000000">
+			<Metadata name="AccumulationRegister.ОстаткиТМЦ.Dimension.Партия" id="1fd3d952-ed7f-452a-8772-7bf1647249fa"/>
+			<Metadata name="AccumulationRegister.ОстаткиТМЦ.Resource.Сумма" id="ada850c3-d46c-48d7-b09c-db0e95ecb749"/>
+			<Metadata name="AccumulationRegister.ОстаткиТМЦ.Dimension.Номенклатура" id="b1e53c3d-69a2-44bc-b273-a7d65487e4c5"/>
+			<Metadata name="AccumulationRegister.ОстаткиТМЦ.Resource.Количество" id="b5bd1348-233d-4925-b206-5f0555909aa2"/>
+			<Metadata name="AccumulationRegister.ОстаткиТМЦ.Dimension.Склад" id="edd86ec4-f22b-4e4e-95e3-a66044cd1b55"/>
+		</Metadata>
+		<Metadata name="AccumulationRegister.УдоиПоЖивотным" id="b80979c0-09a5-43df-a0cc-59170c24f433" configVersion="46c8ee2ef6c7a4419a675addf8fd89a500000000">
+			<Metadata name="AccumulationRegister.УдоиПоЖивотным.Resource.КоличествоМолока" id="46fa0d06-e34e-42b3-9780-4fbc3bf867f0"/>
+			<Metadata name="AccumulationRegister.УдоиПоЖивотным.Resource.Потери" id="516dfda2-a4fe-4d2a-a94f-1a057ccc20f9"/>
+			<Metadata name="AccumulationRegister.УдоиПоЖивотным.Dimension.Ферма" id="5823ec94-1987-46d8-8a4b-fd5689656bef"/>
+			<Metadata name="AccumulationRegister.УдоиПоЖивотным.Resource.ИтоговоеКоличество" id="b8c4425d-2457-4549-825e-1aae0cba83b8"/>
+			<Metadata name="AccumulationRegister.УдоиПоЖивотным.Dimension.Животное" id="b99a5dc8-ba8c-45a1-975e-26b683090b0a"/>
+		</Metadata>
+		<Metadata name="Catalog.ЕдиницыИзмерения" id="668ff079-b605-445c-b3e6-9452c6801a7d" configVersion="5650307f9b51a54283ad9b1cb8382a0e00000000">
+			<Metadata name="Catalog.ЕдиницыИзмерения.Attribute.КодОКЕИ" id="d7ccf2b3-f324-42a6-833f-aaa2e4b0f24c"/>
+			<Metadata name="Catalog.ЕдиницыИзмерения.Attribute.МеждународноеСокращение" id="ea085fff-c476-47a6-a0f6-37fee0146109"/>
+		</Metadata>
+		<Metadata name="Catalog.Животные" id="fa32b215-eaa5-4d34-a171-8bbbcd09544f" configVersion="34353f0c095a754985859c5b927aba0700000000">
+			<Metadata name="Catalog.Животные.Attribute.СреднийУдой" id="536727aa-7808-4bf3-9b6f-70b24483f7e7"/>
+			<Metadata name="Catalog.Животные.Attribute.ДатаРождения" id="747a533e-2cf4-4b82-b881-805f56cc1221"/>
+			<Metadata name="Catalog.Животные.Attribute.ВидЖивотного" id="bc3d8cb7-a6c7-4e14-9467-f5e7eed11bfe"/>
+			<Metadata name="Catalog.Животные.Attribute.Порода" id="c5fca0b4-8614-4011-bd01-2f225b6ff7af"/>
+			<Metadata name="Catalog.Животные.Attribute.ИнвентарныйНомер" id="cd07737f-7fc7-427e-b066-29d7de09b2d2"/>
+			<Metadata name="Catalog.Животные.Attribute.Статус" id="d27a3190-6dae-4eec-922c-a63f93bdfcba"/>
+			<Metadata name="Catalog.Животные.Attribute.Ферма" id="e03929cf-bc2b-4ece-aee2-8665224aa204"/>
+		</Metadata>
+		<Metadata name="Catalog.Контрагенты" id="afb370e8-469b-4ffe-8fc7-01b7ce8468e6" configVersion="c5b2c49da9e5d449944ccf5a2e2e9e9100000000">
+			<Metadata name="Catalog.Контрагенты.Attribute.КПП" id="77e631d5-6a02-44b9-adc8-8cce230ca95e"/>
+			<Metadata name="Catalog.Контрагенты.Attribute.ИНН" id="8022a020-e6c5-4699-b434-6ea1a538452c"/>
+			<Metadata name="Catalog.Контрагенты.Attribute.Телефон" id="a7aed1cb-c908-4879-89fc-bd4845a59e04"/>
+			<Metadata name="Catalog.Контрагенты.Attribute.Адрес" id="f6102b14-d620-4d4e-b005-000c7c94ce43"/>
+		</Metadata>
+		<Metadata name="Catalog.Номенклатура" id="ee8a696f-088e-432d-bebf-78739873fa59" configVersion="45e290752af71248b863157946a3c79e00000000">
+			<Metadata name="Catalog.Номенклатура.Attribute.Артикул" id="24c3383f-b72b-4edc-b937-a1e64e473b0f"/>
+			<Metadata name="Catalog.Номенклатура.Attribute.ТребуетПартионногоУчета" id="38356895-5ea8-4bba-9c2e-89f968fcfafb"/>
+			<Metadata name="Catalog.Номенклатура.Attribute.СрокХраненияВДнях" id="8c7e64d2-825b-4e0d-8606-398ebaab9f85"/>
+			<Metadata name="Catalog.Номенклатура.Attribute.ДопустимыйПроцентПотерь" id="a6df0cbd-8bb1-403f-a2f0-14e70b5ea9d7"/>
+			<Metadata name="Catalog.Номенклатура.Attribute.ВидНоменклатуры" id="c7394506-9f3e-4024-bbf7-e17f2c2367b4"/>
+			<Metadata name="Catalog.Номенклатура.Attribute.ЕдиницаИзмерения" id="fbeaedcc-7998-4dd7-9227-73f0b1397ada"/>
+		</Metadata>
+		<Metadata name="Catalog.Подразделения" id="76e63b96-45df-4a46-af20-7723c3624cd3" configVersion="e4e5743284bc4844a26e53c3e1f2f70a00000000">
+			<Metadata name="Catalog.Подразделения.Attribute.КодПодразделения" id="19e62b13-0dfd-45ea-a001-d073d239c02a"/>
+			<Metadata name="Catalog.Подразделения.Attribute.Ответственный" id="86969e89-dc2f-4a92-8d55-3895f4d988c0"/>
+		</Metadata>
+		<Metadata name="Catalog.ПричиныПотерь" id="789a4fa0-c01e-48a7-b929-22df3712a5c2" configVersion="0d173fe6a828ec4d8a71ffc64c3e82a400000000">
+			<Metadata name="Catalog.ПричиныПотерь.Attribute.Комментарий" id="35e49244-088e-4aff-929a-f20b3ace9aab"/>
+			<Metadata name="Catalog.ПричиныПотерь.Attribute.ТипПричины" id="5de9907f-c938-4874-9838-16c5c814a578"/>
+		</Metadata>
+		<Metadata name="Catalog.Склады" id="4baaf5f5-797f-45f1-b5bb-02ae6b0a1972" configVersion="0aa30b18ba1de54ebf1c707807ccd1c000000000">
+			<Metadata name="Catalog.Склады.Attribute.Адрес" id="224a00d0-db4a-4ead-be5c-34701529005b"/>
+			<Metadata name="Catalog.Склады.Attribute.МатериальноОтветственноеЛицо" id="53fb54c6-9e19-45f9-8c9d-5f328b052388"/>
+			<Metadata name="Catalog.Склады.Attribute.Ферма" id="a51e553b-e1b9-4675-9ea7-d55596de45e2"/>
+			<Metadata name="Catalog.Склады.Attribute.ТипСклада" id="d81d3d68-8f63-4c49-af47-17c631af5692"/>
+		</Metadata>
+		<Metadata name="Catalog.Фермы" id="6a77d11e-6213-481f-83e0-363cdd10fd62" configVersion="b42f449c0a4637428e39b93a0a022e4800000000">
+			<Metadata name="Catalog.Фермы.Attribute.Адрес" id="6882e8c3-2bcf-49f8-ba2a-3a1b044f997e"/>
+			<Metadata name="Catalog.Фермы.Attribute.Ответственный" id="792fa1d1-4589-43dc-bcd2-0cea8dd72a76"/>
+			<Metadata name="Catalog.Фермы.Attribute.Подразделение" id="f4ee535d-b876-4ca9-bebe-e35b2bba3596"/>
+		</Metadata>
+		<Metadata name="Configuration.УчетСельхозПредприятия" id="dc1a507f-eefa-4144-8c5b-9a9f8e8a8268" configVersion="9fd2c5c42ee4bd4b8523759beb145bb300000000"/>
+		<Metadata name="Constant.АдресОрганизации" id="538c89cf-b73a-4d05-bd0c-2ad83a68fbc0" configVersion="9e1f8e921524304d865d0e5efbf043c600000000"/>
+		<Metadata name="Constant.НазваниеОрганизации" id="db0e8fe4-80b7-4ef9-83e1-5685e15f786c" configVersion="7a850e9684d6b346b0bcf60f6de5daee00000000"/>
+		<Metadata name="Constant.ОсновнаяФерма" id="57e2d3c5-592b-4538-b770-c9dd501432ee" configVersion="2fb97114e34f3645a6678d448a82b6ee00000000"/>
+		<Metadata name="Constant.ОсновнойСклад" id="a851be66-4e12-45c0-b2d5-66dda490c804" configVersion="46d97a07ee8d1e4ab4eb41b1030d486f00000000"/>
+		<Metadata name="Constant.РуководительОрганизации" id="451cd496-6f34-4475-ab42-2796c01c5b2e" configVersion="72056e5eabafa64b8b42cdae8724278e00000000"/>
+		<Metadata name="Document.ОприходованиеМолока" id="320870a1-442a-49e7-8604-41893319e68b" configVersion="cbb6662554248e4aa7d7fe2e8a5f9d8200000000">
+			<Metadata name="Document.ОприходованиеМолока.Attribute.Ответственный" id="20965a03-0553-4f5e-96c9-22b5cf50cdd3"/>
+			<Metadata name="Document.ОприходованиеМолока.Attribute.Склад" id="4dc3ad23-4d09-4479-acf0-0ee147d135b6"/>
+			<Metadata name="Document.ОприходованиеМолока.TabularSection.Продукция.Attribute.Сумма" id="4ef15e5e-9923-40fe-9aad-ea8658068e87"/>
+			<Metadata name="Document.ОприходованиеМолока.TabularSection.Продукция.Attribute.Количество" id="668bbd0a-9339-4683-8bdf-410284f57835"/>
+			<Metadata name="Document.ОприходованиеМолока.TabularSection.Продукция.Attribute.Цена" id="74ff62f6-170a-4ab5-b4ff-b080f6ca856a"/>
+			<Metadata name="Document.ОприходованиеМолока.TabularSection.Продукция" id="7a19e23c-6c71-4ed7-972e-1cd2bfc0151c"/>
+			<Metadata name="Document.ОприходованиеМолока.TabularSection.Продукция.Attribute.Партия" id="7ced4b1a-d6cf-4394-8613-777073a44bdb"/>
+			<Metadata name="Document.ОприходованиеМолока.TabularSection.Продукция.Attribute.Номенклатура" id="90862de9-2d01-437d-89e1-0e22d90d37cf"/>
+			<Metadata name="Document.ОприходованиеМолока.Attribute.Ферма" id="933171c1-227f-4789-99f2-9f0fad540854"/>
+			<Metadata name="Document.ОприходованиеМолока.TabularSection.Продукция.Attribute.ДатаНадоя" id="c177c78b-fe37-4b5c-8995-b6193b399e19"/>
+			<Metadata name="Document.ОприходованиеМолока.Attribute.Комментарий" id="c8fb6139-0b1b-4eae-881c-49619b0b8339"/>
+		</Metadata>
+		<Metadata name="Document.ОприходованиеМолока.ObjectModule" id="320870a1-442a-49e7-8604-41893319e68b.0" configVersion="c4a41ba42b347c42bdfcdf9cec6c9bfc00000000"/>
+		<Metadata name="Document.ПеремещениеМеждуСкладами" id="d1d50671-88fd-435d-8b7d-44c45abb298d" configVersion="72c9c6e28e1d0c49a097b562303dc23000000000">
+			<Metadata name="Document.ПеремещениеМеждуСкладами.TabularSection.Товары.Attribute.Количество" id="03692200-cce2-4e89-9cda-d49cde29cd0b"/>
+			<Metadata name="Document.ПеремещениеМеждуСкладами.TabularSection.Товары.Attribute.Номенклатура" id="12c02076-9219-44d1-8f40-4b05be4c4747"/>
+			<Metadata name="Document.ПеремещениеМеждуСкладами.TabularSection.Товары.Attribute.Цена" id="34434d57-6731-4e35-95a2-11ed325243c6"/>
+			<Metadata name="Document.ПеремещениеМеждуСкладами.TabularSection.Товары" id="41c492af-33bf-4f03-890c-8826f8108282"/>
+			<Metadata name="Document.ПеремещениеМеждуСкладами.Attribute.Комментарий" id="58667341-1883-4f9a-947c-8938a34fd041"/>
+			<Metadata name="Document.ПеремещениеМеждуСкладами.TabularSection.Товары.Attribute.Партия" id="6511f23d-238c-425f-91c3-f158ed4956b0"/>
+			<Metadata name="Document.ПеремещениеМеждуСкладами.Attribute.СкладОтправитель" id="777a109a-076d-4cc1-bfc7-d1232f431b7a"/>
+			<Metadata name="Document.ПеремещениеМеждуСкладами.TabularSection.Товары.Attribute.Сумма" id="c29f6938-e1e4-4c0e-bcdc-8156122b6ead"/>
+			<Metadata name="Document.ПеремещениеМеждуСкладами.Attribute.Ответственный" id="c3d56f3e-14ce-4a94-b1d0-e9fe9f7dd70e"/>
+			<Metadata name="Document.ПеремещениеМеждуСкладами.Attribute.СкладПолучатель" id="c96d26b6-dd46-4cdf-88b0-605a7b1a63ad"/>
+		</Metadata>
+		<Metadata name="Document.ПеремещениеМеждуСкладами.ObjectModule" id="d1d50671-88fd-435d-8b7d-44c45abb298d.0" configVersion="7fdf48d053c13e4bb2c287cbcf4ad82000000000"/>
+		<Metadata name="Document.ПоступлениеЗерна" id="0cbb19b3-8685-4762-91c3-e02483798685" configVersion="148ba8ff897a1d49b883bbfe5f5d42bb00000000">
+			<Metadata name="Document.ПоступлениеЗерна.TabularSection.Зерно.Attribute.Сумма" id="08965b3c-bf90-4905-b3f1-e34f1a18cbfb"/>
+			<Metadata name="Document.ПоступлениеЗерна.TabularSection.Зерно" id="4355430a-8ffc-4b86-8cac-cdf23340fbad"/>
+			<Metadata name="Document.ПоступлениеЗерна.Attribute.Комментарий" id="470e0573-a6b7-4fe4-a6ae-1f9803abd6ab"/>
+			<Metadata name="Document.ПоступлениеЗерна.TabularSection.Зерно.Attribute.Цена" id="553020b7-5989-48fd-befe-15901df430c0"/>
+			<Metadata name="Document.ПоступлениеЗерна.Attribute.Склад" id="59b99e23-8d6a-4dd3-8b83-f43e84c90eea"/>
+			<Metadata name="Document.ПоступлениеЗерна.TabularSection.Зерно.Attribute.Сорность" id="6c81c595-70f7-48d7-a6fa-fc6aa94d327a"/>
+			<Metadata name="Document.ПоступлениеЗерна.Attribute.Контрагент" id="6dadf0fb-760a-45af-aa84-4a5c8b63c47d"/>
+			<Metadata name="Document.ПоступлениеЗерна.TabularSection.Зерно.Attribute.Партия" id="84a79a9e-2cf4-4015-bad1-ea65acf37a68"/>
+			<Metadata name="Document.ПоступлениеЗерна.TabularSection.Зерно.Attribute.Влажность" id="994d59ac-8ae5-4916-aa40-bfe5fa1eb9a6"/>
+			<Metadata name="Document.ПоступлениеЗерна.TabularSection.Зерно.Attribute.Номенклатура" id="a91b9548-17ed-4c1e-910d-9322416d2175"/>
+			<Metadata name="Document.ПоступлениеЗерна.TabularSection.Зерно.Attribute.Количество" id="d447ce73-4515-4259-a767-f563613d6162"/>
+			<Metadata name="Document.ПоступлениеЗерна.Attribute.Ответственный" id="fe51dfd8-4658-4148-a181-5d5271408f12"/>
+		</Metadata>
+		<Metadata name="Document.ПоступлениеЗерна.ObjectModule" id="0cbb19b3-8685-4762-91c3-e02483798685.0" configVersion="21ddc58ce0efba4a97254aef03bafa5a00000000"/>
+		<Metadata name="Document.ПоступлениеМПЗ" id="23a0b0fc-30be-41e3-a590-548326b943be" configVersion="6af220af516f7340b566625fa1f3ec9400000000">
+			<Metadata name="Document.ПоступлениеМПЗ.Attribute.Контрагент" id="2b15db02-0ba8-4309-9afe-45be009a654a"/>
+			<Metadata name="Document.ПоступлениеМПЗ.TabularSection.Материалы.Attribute.Цена" id="513de6cf-dd84-4be3-b6ef-2a1e88b37e4d"/>
+			<Metadata name="Document.ПоступлениеМПЗ.Attribute.Комментарий" id="53f706c0-1aa2-41f2-a2bf-511fcaaa46eb"/>
+			<Metadata name="Document.ПоступлениеМПЗ.TabularSection.Материалы.Attribute.Сумма" id="6afbfc4c-86a2-4a82-ad03-c9a2b5a26bd1"/>
+			<Metadata name="Document.ПоступлениеМПЗ.TabularSection.Материалы.Attribute.Номенклатура" id="7f6b7bed-c9e2-438b-8e28-4c7127b45d8c"/>
+			<Metadata name="Document.ПоступлениеМПЗ.Attribute.Склад" id="8cd39c97-7cf6-40fc-b107-0109ba02ddd1"/>
+			<Metadata name="Document.ПоступлениеМПЗ.Attribute.Ответственный" id="afdd97d1-ebc4-4d7e-a322-a1d86b7c7d3e"/>
+			<Metadata name="Document.ПоступлениеМПЗ.TabularSection.Материалы.Attribute.Партия" id="c962d6ea-e049-40a3-9546-0c3863f0385a"/>
+			<Metadata name="Document.ПоступлениеМПЗ.TabularSection.Материалы" id="e69891e6-006f-4981-a215-7d32db3bc490"/>
+			<Metadata name="Document.ПоступлениеМПЗ.TabularSection.Материалы.Attribute.Количество" id="f5900179-89b3-46c3-93fa-2d835d63a81a"/>
+		</Metadata>
+		<Metadata name="Document.ПоступлениеМПЗ.ObjectModule" id="23a0b0fc-30be-41e3-a590-548326b943be.0" configVersion="5568e2d48236384fb4ebd058b2259bed00000000"/>
+		<Metadata name="Document.РегистрацияУдоя" id="28a44130-0705-4cb6-b899-b00794af9083" configVersion="cc3ef6cb3252d74bb139e723ad5aa7d500000000">
+			<Metadata name="Document.РегистрацияУдоя.Attribute.Комментарий" id="0eaafd54-3a6e-4755-81b0-4f171f44d13b"/>
+			<Metadata name="Document.РегистрацияУдоя.TabularSection.Удои.Attribute.ПричинаПотерь" id="27a7235c-b239-4497-b24f-cda6519f6f4d"/>
+			<Metadata name="Document.РегистрацияУдоя.Attribute.Ответственный" id="9bec50b9-c540-4207-8e67-d2706b2ce6d0"/>
+			<Metadata name="Document.РегистрацияУдоя.TabularSection.Удои.Attribute.КоличествоМолока" id="a5076350-555a-429e-b81f-9464b6518cf0"/>
+			<Metadata name="Document.РегистрацияУдоя.Attribute.Ферма" id="ac1ef2b0-f74e-4c92-b18c-70245a84a09d"/>
+			<Metadata name="Document.РегистрацияУдоя.TabularSection.Удои" id="ada54143-73cb-4b71-98a3-380636e031aa"/>
+			<Metadata name="Document.РегистрацияУдоя.TabularSection.Удои.Attribute.ИтоговоеКоличество" id="adcb5b7e-43ad-44a9-9826-edd6582b589a"/>
+			<Metadata name="Document.РегистрацияУдоя.TabularSection.Удои.Attribute.Потери" id="eb2d8b15-b605-4489-87fb-99ae5e4a281c"/>
+			<Metadata name="Document.РегистрацияУдоя.TabularSection.Удои.Attribute.Животное" id="f5263dfc-0ad0-4201-b5ed-903f447a7d84"/>
+		</Metadata>
+		<Metadata name="Document.РегистрацияУдоя.ObjectModule" id="28a44130-0705-4cb6-b899-b00794af9083.0" configVersion="3873bf280c880a468f3a4747143f2c6a00000000"/>
+		<Metadata name="Document.СписаниеМПЗ" id="425eac11-100c-47c6-babf-d175251138da" configVersion="3fe36eb015227349a41ef01a642d7a7000000000">
+			<Metadata name="Document.СписаниеМПЗ.TabularSection.Материалы.Attribute.Цена" id="2cafbf83-df5b-4a09-9235-e92a756407fd"/>
+			<Metadata name="Document.СписаниеМПЗ.TabularSection.Материалы.Attribute.Номенклатура" id="3602adeb-223f-430a-a74f-0fde6767843e"/>
+			<Metadata name="Document.СписаниеМПЗ.TabularSection.Материалы.Attribute.Количество" id="4650f4c8-e7a7-48dd-9c64-e327b1327266"/>
+			<Metadata name="Document.СписаниеМПЗ.TabularSection.Материалы" id="55658337-4320-48cc-b1a3-49b362f7260c"/>
+			<Metadata name="Document.СписаниеМПЗ.Attribute.Комментарий" id="80878d06-ab12-49f9-81c3-208cbb84a621"/>
+			<Metadata name="Document.СписаниеМПЗ.Attribute.ВидОперацииСписания" id="8359b35c-abd5-470d-bc3e-206d3367a245"/>
+			<Metadata name="Document.СписаниеМПЗ.Attribute.Склад" id="b0314fa9-0e60-4adb-9b47-4c2663a54fce"/>
+			<Metadata name="Document.СписаниеМПЗ.TabularSection.Материалы.Attribute.Партия" id="bf356838-eda6-45d0-9dfc-d405e749e088"/>
+			<Metadata name="Document.СписаниеМПЗ.Attribute.Ответственный" id="d93e09c9-01aa-4dfc-b596-cb0b9dd9e6a0"/>
+			<Metadata name="Document.СписаниеМПЗ.Attribute.Подразделение" id="e807cf63-bdf9-4b8a-b489-f80094ac071d"/>
+			<Metadata name="Document.СписаниеМПЗ.TabularSection.Материалы.Attribute.Сумма" id="efcf923b-514c-4583-af23-2bf0f8766f22"/>
+		</Metadata>
+		<Metadata name="Document.СписаниеМПЗ.ObjectModule" id="425eac11-100c-47c6-babf-d175251138da.0" configVersion="d98fe06bf69cc9478821f069fc4c3a0900000000"/>
+		<Metadata name="Enum.ВидЖивотного" id="e715c44d-a3ee-4a84-8a45-851cadf57dba" configVersion="c762b89a0ab05f4ca15b7fe7664ab23300000000">
+			<Metadata name="Enum.ВидЖивотного.EnumValue.Корова" id="2c3ed759-875c-48a2-abf8-53e27f5f3053"/>
+			<Metadata name="Enum.ВидЖивотного.EnumValue.Теленок" id="3dd3ffc6-6725-4bfe-8fd2-33a76904789b"/>
+			<Metadata name="Enum.ВидЖивотного.EnumValue.Бык" id="db724091-a052-441a-8741-68001e4e5b35"/>
+		</Metadata>
+		<Metadata name="Enum.ВидНоменклатуры" id="7cc14dc7-0f38-49ee-8878-9d7bc113bce0" configVersion="1f550373f7606646a105c6b7fb4c287e00000000">
+			<Metadata name="Enum.ВидНоменклатуры.EnumValue.Молоко" id="0954326e-4a22-4ace-9dae-3734adba330d"/>
+			<Metadata name="Enum.ВидНоменклатуры.EnumValue.Удобрения" id="2220f111-756b-465c-acd6-d405c18e101e"/>
+			<Metadata name="Enum.ВидНоменклатуры.EnumValue.Зерно" id="3a142083-ef30-4585-b515-8e59d14c094f"/>
+			<Metadata name="Enum.ВидНоменклатуры.EnumValue.ГСМ" id="473da5da-08e7-47f2-a73a-5e249cf2d75a"/>
+			<Metadata name="Enum.ВидНоменклатуры.EnumValue.Материалы" id="5161cccd-590b-468a-a753-e367482c7a6a"/>
+			<Metadata name="Enum.ВидНоменклатуры.EnumValue.ГотоваяПродукция" id="73117d0c-c68c-42a3-8f70-ba97328e5606"/>
+			<Metadata name="Enum.ВидНоменклатуры.EnumValue.Корма" id="c1038652-f53a-4679-946b-67edba98be1a"/>
+			<Metadata name="Enum.ВидНоменклатуры.EnumValue.Запчасти" id="f556cf7e-38b5-478f-bde3-f1c4319ac1ed"/>
+		</Metadata>
+		<Metadata name="Enum.ВидОперацииСписания" id="b608f452-fd16-4b8b-9875-17509895cf95" configVersion="b1144cbfc212fc4a8b4d9136ca797a4000000000">
+			<Metadata name="Enum.ВидОперацииСписания.EnumValue.ЕстественнаяУбыль" id="254d5df4-6b21-4457-b915-5caa59be640c"/>
+			<Metadata name="Enum.ВидОперацииСписания.EnumValue.Недостача" id="269ab8ba-e74a-4a73-a310-84c3f0c48fb2"/>
+			<Metadata name="Enum.ВидОперацииСписания.EnumValue.Порча" id="3fe35d2b-435c-47df-937e-a5e6c1a63dc8"/>
+			<Metadata name="Enum.ВидОперацииСписания.EnumValue.ВПроизводство" id="864960a2-a620-4258-b2dd-21292235720b"/>
+		</Metadata>
+		<Metadata name="Enum.ПричинаПотерьМолока" id="005916ba-1b86-44d6-ad52-1d7f6e1081ed" configVersion="eb76c1a3c8af8c4ca1506f25b9a11e3100000000">
+			<Metadata name="Enum.ПричинаПотерьМолока.EnumValue.ТехнологическиеПотери" id="08a4fe69-5348-4901-b7aa-00694edd3dbe"/>
+			<Metadata name="Enum.ПричинаПотерьМолока.EnumValue.Пролив" id="10e3c39f-790e-4a94-8152-742644bd20f2"/>
+			<Metadata name="Enum.ПричинаПотерьМолока.EnumValue.ОшибкиДоения" id="6b6f6da0-2bc5-4554-b52d-752dc43eaf03"/>
+			<Metadata name="Enum.ПричинаПотерьМолока.EnumValue.ИнаяПричина" id="e3cddf50-c9ac-449e-a92e-3f246bf5a8d1"/>
+			<Metadata name="Enum.ПричинаПотерьМолока.EnumValue.БолезньЖивотного" id="facfc8e1-dd34-4ac5-8e93-10bd7728cb8f"/>
+		</Metadata>
+		<Metadata name="Enum.СтатусЖивотного" id="af847d91-738b-40e4-bbb5-b0dc1845e03f" configVersion="cfc66ec95bab9f4e84b70669909a510600000000">
+			<Metadata name="Enum.СтатусЖивотного.EnumValue.Выбыло" id="50c497e2-9ec8-4533-b679-f395ff7315bf"/>
+			<Metadata name="Enum.СтатусЖивотного.EnumValue.ВСтаде" id="c131d16d-99ce-48ed-b10f-5d19d9561df9"/>
+			<Metadata name="Enum.СтатусЖивотного.EnumValue.НаОткормке" id="d34b36dc-a4df-49df-845d-e7a608929008"/>
+			<Metadata name="Enum.СтатусЖивотного.EnumValue.НаЛечении" id="fb5d953b-2de4-49d3-835d-8c9ecafa4911"/>
+		</Metadata>
+		<Metadata name="Enum.ТипСклада" id="0f9d582f-a2b4-4cd0-b6af-26cadbe704e5" configVersion="8d1b462968bb414495e37b11667de47100000000">
+			<Metadata name="Enum.ТипСклада.EnumValue.СкладГСМ" id="2671f1a4-dedd-4edf-a05e-2b44d9e68673"/>
+			<Metadata name="Enum.ТипСклада.EnumValue.СкладМатериалов" id="5d34f656-0d1e-4cf9-92c8-34edccb7b17f"/>
+			<Metadata name="Enum.ТипСклада.EnumValue.Зернохранение" id="68d1ae33-13ff-43ca-b083-d04a95bd2e97"/>
+			<Metadata name="Enum.ТипСклада.EnumValue.СкладГотовойПродекции" id="9c9c8676-0a47-4a51-99d0-1d467ecc06a3"/>
+			<Metadata name="Enum.ТипСклада.EnumValue.Холодильник" id="c4791895-a92e-4e31-8409-9ab403422e91"/>
+		</Metadata>
+		<Metadata name="Language.Русский" id="9c70f9b6-4ed0-45f7-bdd7-7831878a7481" configVersion="69221b5cdf891141a9794420ddad9df500000000"/>
+		<Metadata name="Report.ДвижениеТМЦПоСкладам" id="0ae32c42-28ce-43a2-bfcb-063e9c7dff42" configVersion="8cb9cd3df5528444979c305e070e89b300000000"/>
+		<Metadata name="Report.ДвижениеТМЦПоСкладам.Template.ОсновнаяСхемаКомпоновкиДанных" id="141b88bd-8bdc-4b96-bbef-0ef5e15cd1b8" configVersion="7055beda64fd9549a0b2cf655885e84300000000"/>
+		<Metadata name="Report.ДвижениеТМЦПоСкладам.Template.ОсновнаяСхемаКомпоновкиДанных.Template" id="141b88bd-8bdc-4b96-bbef-0ef5e15cd1b8.0" configVersion="6a6272944190104d87dca453ee41ba1b00000000"/>
+		<Metadata name="Report.ОстаткиТМЦПоСкладам" id="07b9744c-1142-42c6-a9fa-22d611b5b1f0" configVersion="54e1123d68b3a143bc52490d78072e3d00000000"/>
+		<Metadata name="Report.ОстаткиТМЦПоСкладам.Template.ОсновнаяСхемаКомпоновкиДанных" id="bc125ec9-f50e-4ba9-92a6-d73d4edf31fc" configVersion="5cf02995b3e45248a6bcfd53729f4b9300000000"/>
+		<Metadata name="Report.ОстаткиТМЦПоСкладам.Template.ОсновнаяСхемаКомпоновкиДанных.Template" id="bc125ec9-f50e-4ba9-92a6-d73d4edf31fc.0" configVersion="3bb604df8052f047a2b6306bf40244c700000000"/>
+		<Metadata name="Report.УдоиПоЖивотным" id="7dd4decf-e993-4ef9-b0b3-c985d4bbc226" configVersion="803373f76a67d04f888740031688df8700000000"/>
+		<Metadata name="Report.УдоиПоЖивотным.Template.ОсновнаяСхемаКомпоновкиДанных" id="338634bb-7ba9-4d3f-a648-a41a667eedf8" configVersion="eae8b0cc28e2fc48b44bcb9e0b3913a300000000"/>
+		<Metadata name="Report.УдоиПоЖивотным.Template.ОсновнаяСхемаКомпоновкиДанных.Template" id="338634bb-7ba9-4d3f-a648-a41a667eedf8.0" configVersion="946d97b29242c447be1fc0f25b822d2d00000000"/>
+		<Metadata name="Role.Администратор" id="3febe09e-af93-4738-a8a5-283d9daf39a1" configVersion="e5ec1f486da34c4b8d86f77acf8ce73b00000000"/>
+		<Metadata name="Role.Администратор.Rights" id="3febe09e-af93-4738-a8a5-283d9daf39a1.0" configVersion="60d895c38c92c94e94c07ffbaf78768800000000"/>
+		<Metadata name="Role.Кладовщик" id="f02c3e11-9943-4439-adc8-d461dfe98fbf" configVersion="34e09d407a886b42ba316f31969bdb6700000000"/>
+		<Metadata name="Role.Кладовщик.Rights" id="f02c3e11-9943-4439-adc8-d461dfe98fbf.0" configVersion="112c694e096ea2499e13e3e181d2c04900000000"/>
+		<Metadata name="Role.ОператорЖивотноводства" id="5547f71f-5a2d-4d72-8cd7-b7e1e3eda91e" configVersion="1ad77825e72cb14a93c2b7707be7c25900000000"/>
+		<Metadata name="Role.ОператорЖивотноводства.Rights" id="5547f71f-5a2d-4d72-8cd7-b7e1e3eda91e.0" configVersion="0a487425f0ff684291f3d034e7b3594c00000000"/>
+		<Metadata name="Role.Руководитель" id="ef844d02-e1eb-4caf-8f2e-bcf23dd86305" configVersion="e48ea25705c97f41842626781e0e857100000000"/>
+		<Metadata name="Role.Руководитель.Rights" id="ef844d02-e1eb-4caf-8f2e-bcf23dd86305.0" configVersion="aadd2d1229595f41859cf85f1544978900000000"/>
+		<Metadata name="Subsystem.Администрирвоание" id="7a4dd301-b8a3-4e7e-8a60-97334232dbc6" configVersion="312cc3409225244db4bd1fd94cec35e000000000"/>
+		<Metadata name="Subsystem.Животноводство" id="00768c0c-1e03-4663-a476-c705bd9b298b" configVersion="b91bdf864fb67f419d5f0aa02d42d1d200000000"/>
+		<Metadata name="Subsystem.НормативноСправочнаяИнформация" id="aa413c51-a540-450d-85cf-50d74c19001e" configVersion="ac6ff5cad0c20f4489fba615f7495b0b00000000"/>
+		<Metadata name="Subsystem.Отчетность" id="d59507ed-6d37-41cb-aef6-84eca9308651" configVersion="763b1d4c3eecec46a8ad9ffaadc304ba00000000"/>
+		<Metadata name="Subsystem.СкладскойУчет" id="89e396f3-c6df-4af7-b5da-ecc51fd3e5a0" configVersion="dfac34a8ea03f34bad3bb90ad40d566700000000"/>
+	</ConfigVersions>
+</ConfigDumpInfo>
